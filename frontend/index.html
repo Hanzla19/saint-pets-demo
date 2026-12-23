@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#123C32" />
+    <meta name="description" content="Saint Pets is a pet care membership in San Diego. Visit any veterinarian, then call or text our 24/7 human team. All animals welcome." />
+    <title>Saint Pets | Pet care membership, 24/7 human support</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23123C32'/%3E%3Cg fill='%23D6B56D'%3E%3Cellipse cx='19' cy='28' rx='5' ry='7'/%3E%3Cellipse cx='28' cy='19' rx='5' ry='7.5'/%3E%3Cellipse cx='38' cy='19' rx='5' ry='7.5'/%3E%3Cellipse cx='47' cy='28' rx='5' ry='7'/%3E%3Cpath d='M32 32c-8 0-15 8-15 14 0 5 4 7 9 7 2.500 0 4-1 6-1s3.500 1 6 1c5 0 9-2 9-7 0-6-7-14-15-14z'/%3E%3C/g%3E%3C/svg%3E" />
+    <style>
+      /* Pure-CSS splash so the brand shows before JavaScript loads. Removed by main.jsx. */
+      #splash{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#123C32;transition:opacity .5s ease,visibility .5s}
+      #splash.hide{opacity:0;visibility:hidden}
+      #splash .trail{position:relative;width:180px;height:120px}
+      #splash svg{position:absolute;width:34px;height:34px;fill:#D6B56D;opacity:0;animation:step 1.6s ease-in-out infinite}
+      #splash svg:nth-child(1){left:0;top:70px;transform:rotate(-20deg)}
+      #splash svg:nth-child(2){left:48px;top:20px;transform:rotate(15deg);animation-delay:.25s}
+      #splash svg:nth-child(3){left:96px;top:66px;transform:rotate(-15deg);animation-delay:.5s}
+      #splash svg:nth-child(4){left:144px;top:16px;transform:rotate(18deg);animation-delay:.75s}
+      @keyframes step{0%{opacity:0}25%,60%{opacity:1}100%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){#splash svg{animation:none;opacity:1}}
+    </style>
+  </head>
+  <body>
+    <div id="splash" role="status" aria-label="Loading Saint Pets">
+      <div class="trail">
+        <svg viewBox="0 0 64 64"><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="15" rx="6.500" ry="9"/><ellipse cx="38" cy="15" rx="6.500" ry="9"/><ellipse cx="50" cy="26" rx="6" ry="8"/><path d="M32 30c-9 0-17 9-17 16 0 6 5 8 10 8 3 0 5-1 7-1s4 1 7 1c5 0 10-2 10-8 0-7-8-16-17-16z"/></svg>
+        <svg viewBox="0 0 64 64"><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="15" rx="6.500" ry="9"/><ellipse cx="38" cy="15" rx="6.500" ry="9"/><ellipse cx="50" cy="26" rx="6" ry="8"/><path d="M32 30c-9 0-17 9-17 16 0 6 5 8 10 8 3 0 5-1 7-1s4 1 7 1c5 0 10-2 10-8 0-7-8-16-17-16z"/></svg>
+        <svg viewBox="0 0 64 64"><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="15" rx="6.500" ry="9"/><ellipse cx="38" cy="15" rx="6.500" ry="9"/><ellipse cx="50" cy="26" rx="6" ry="8"/><path d="M32 30c-9 0-17 9-17 16 0 6 5 8 10 8 3 0 5-1 7-1s4 1 7 1c5 0 10-2 10-8 0-7-8-16-17-16z"/></svg>
+        <svg viewBox="0 0 64 64"><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="15" rx="6.500" ry="9"/><ellipse cx="38" cy="15" rx="6.500" ry="9"/><ellipse cx="50" cy="26" rx="6" ry="8"/><path d="M32 30c-9 0-17 9-17 16 0 6 5 8 10 8 3 0 5-1 7-1s4 1 7 1c5 0 10-2 10-8 0-7-8-16-17-16z"/></svg>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

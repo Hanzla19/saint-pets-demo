@@ -1,0 +1,3 @@
+{ "name": "saint-pets-browser-checks", "private": true, "type": "module",
+  "scripts": { "check": "node journey.mjs", "audit": "node audit.mjs", "shots": "node home-screenshots.mjs", "hero": "node hero-3d.mjs" },
+  "dependencies": { "puppeteer-core": "^23.0.0", "axe-core": "^4.10.0", "pngjs": "^7.0.0", "@sparticuz/chromium": "^131.0.0" } }

@@ -1,0 +1,43 @@
+@import 'lenis/dist/lenis.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream font-sans text-charcoal antialiased; text-rendering: optimizeLegibility; }
+  h1, h2, h3 { @apply font-display text-forest; font-variation-settings: 'SOFT' 80, 'WONK' 0; letter-spacing: -0.015em; }
+  .dark-surface h1, .dark-surface h2, .dark-surface h3 { @apply text-cream; }
+  /* Visible keyboard focus on every surface: forest on light, champagne on dark. */
+  :focus-visible { outline: 3px solid #123C32; outline-offset: 3px; border-radius: 6px; }
+  .dark-surface :focus-visible { outline-color: #D6B56D; }
+  ::selection { background: #D6B56D; color: #123C32; }
+}
+
+@layer components {
+  .glass {
+    background: linear-gradient(135deg, rgba(255,255,255,.16), rgba(255,255,255,.05));
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid rgba(255,255,255,.2);
+  }
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .section-y { @apply py-20 md:py-28; }
+  .input {
+    @apply w-full rounded-xl border border-forest/20 bg-white px-4 py-3 text-base text-charcoal shadow-sm transition
+           placeholder:text-charcoal/40 focus:border-forest focus:outline-none focus:ring-4 focus:ring-champagne/40;
+  }
+  .input[aria-invalid='true'] { @apply border-red-700 ring-2 ring-red-700/20; }
+}
+
+.tilt { transform-style: preserve-3d; will-change: transform; transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+.tilt.is-moving { transition: transform .06s linear; }
+.tilt .glare {
+  position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(420px circle at var(--mx,50%) var(--my,0%), rgba(255,255,255,.22), transparent 60%);
+}
+.tilt:hover .glare { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}

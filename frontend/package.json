@@ -1,0 +1,38 @@
+{
+  "name": "saint-pets-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.0.0",
+    "@fontsource-variable/fraunces": "^5.0.0",
+    "@react-three/fiber": "^8.17.10",
+    "axios": "^1.7.2",
+    "framer-motion": "^11.3.0",
+    "lenis": "^1.1.9",
+    "lucide-react": "^0.436.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0",
+    "three": "^0.166.1"
+  },
+  "devDependencies": {
+    "@react-three/test-renderer": "^8.2.1",
+    "@testing-library/jest-dom": "^6.4.8",
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "jsdom": "^24.1.1",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10",
+    "vite": "^5.4.0",
+    "vitest": "^2.0.5"
+  }
+}
