@@ -1,10 +1,10 @@
 services:
   - type: web
-    name: saint-pets
+    name: saint-pets-review-hanzla
     runtime: node
     plan: free
-    buildCommand: npm install && npm run build
-    startCommand: npm start
+    buildCommand: mkdir -p app && unzip -oq saint-pets.zip -d app && cd app/frontend && npm install && npm run build && cd ../backend && npm install --omit=dev && npm run seed
+    startCommand: cd app/backend && node server.js
     healthCheckPath: /api/health/ready
     envVars:
       - key: NODE_ENV
@@ -17,27 +17,13 @@ services:
         generateValue: true
       - key: JWT_EXPIRES_IN
         value: 8h
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
       - key: PUBLIC_SITE_URL
-        sync: false
+        value: https://saint-pets-review-hanzla.onrender.com
       - key: CLIENT_URL
-        sync: false
-      - key: STRIPE_SECRET_KEY
-        sync: false
-      - key: STRIPE_WEBHOOK_SECRET
-        sync: false
-      - key: EMAIL_PROVIDER
-        value: smtp
-      - key: EMAIL_FROM
-        sync: false
-      - key: SMTP_HOST
-        sync: false
-      - key: SMTP_PORT
-        value: 587
-      - key: SMTP_USER
-        sync: false
-      - key: SMTP_PASS
-        sync: false
-      - key: ADMIN_NOTIFY_EMAIL
-        sync: false
+        value: https://saint-pets-review-hanzla.onrender.com
       - key: STORAGE_DRIVER
         value: database
